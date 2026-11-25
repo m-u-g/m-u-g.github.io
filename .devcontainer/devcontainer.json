@@ -4,6 +4,9 @@
   "service": "app",
   "workspaceFolder": "/workspace",
   "postCreateCommand": "bundle install",
+  "remoteEnv": {
+    "SHELL": "/bin/bash"
+  },
   "forwardPorts": [
     4000
   ],

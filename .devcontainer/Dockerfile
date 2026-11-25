@@ -4,10 +4,13 @@ RUN apk add --no-cache \
     build-base \
     libstdc++ \
     git \
-    gcompat
+    gcompat \
+    bash
+
+ENV SHELL=/bin/bash
 
 RUN gem install bundler jekyll
 
 WORKDIR /workspace
 
-CMD ["sh"]
+CMD ["bash"]

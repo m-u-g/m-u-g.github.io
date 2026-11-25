@@ -5,5 +5,11 @@ services:
       dockerfile: Dockerfile
     volumes:
       - ..:/workspace:cached
+      - claude-data:/root/.claude
     command: sleep infinity
     working_dir: /workspace
+    environment:
+      SHELL: /bin/bash
+
+volumes:
+  claude-data:
